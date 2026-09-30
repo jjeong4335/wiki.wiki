@@ -6,14 +6,6 @@
   <img width="60%" alt="HealthyFoodsNYC-ContextDiagram (1)" src="https://github.com/user-attachments/assets/0afbcc0a-1215-446c-83ba-7b7be1422a85" />
   <img width="100%" alt="HealthyFoodsNYC-ContextDiagram2" src="https://github.com/user-attachments/assets/96c00ed1-49e6-489c-b70b-28cfc103877f" />
 </p>
-# High Level Analysis
-
-## High-Level Context Diagram
-
-<p align="center">
-  <img width="60%" alt="HealthyFoodsNYC-ContextDiagram (1)" src="https://github.com/user-attachments/assets/4f3322ae-f7c0-4e7c-b9c5-eb5ec166bc38" />
-  <img width="100%" alt="HealthyFoodsNYC-ContextDiagram2" src="https://github.com/user-attachments/assets/96c00ed1-49e6-489c-b70b-28cfc103877f" />
-</p>
 
 ## User Personas
 
